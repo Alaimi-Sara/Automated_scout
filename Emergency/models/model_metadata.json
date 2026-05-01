@@ -1,0 +1,74 @@
+{
+  "feature_cols": [
+    "alert_type",
+    "n_scouts_nearby",
+    "n_cameras_active",
+    "temperature_C",
+    "humidity_pct",
+    "wind_speed_kmh",
+    "weather",
+    "terrain_type",
+    "hour_of_day",
+    "time_of_day",
+    "detection_confidence",
+    "dist_from_group_m",
+    "battery_avg_pct",
+    "sos_active",
+    "fall_detected_dossard",
+    "n_alerts_last_1h",
+    "response_time_min"
+  ],
+  "cat_cols": [
+    "alert_type",
+    "weather",
+    "terrain_type",
+    "time_of_day"
+  ],
+  "urgency_classes": [
+    "CRITICAL",
+    "HIGH",
+    "LOW",
+    "MEDIUM"
+  ],
+  "action_classes": [
+    "call_emergency",
+    "crowd_control",
+    "evacuate",
+    "first_aid",
+    "observe_and_wait",
+    "search_rescue",
+    "water_rescue"
+  ],
+  "encoders": {
+    "alert_type": [
+      "collapsed",
+      "crowd_danger",
+      "drowning",
+      "fire",
+      "isolated",
+      "normal",
+      "smoke",
+      "sos"
+    ],
+    "weather": [
+      "cloudy",
+      "foggy",
+      "rainy",
+      "sunny",
+      "windy"
+    ],
+    "terrain_type": [
+      "forest",
+      "mountain",
+      "open_field",
+      "river",
+      "urban"
+    ],
+    "time_of_day": [
+      "afternoon",
+      "evening",
+      "morning",
+      "night"
+    ]
+  }
+}

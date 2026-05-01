@@ -1,0 +1,251 @@
+text,alert_type,weather,terrain,temperature,humidity,wind_speed,sos_active,fall_detected,urgency_level,action_code
+feu dans la forêt,fire,stormy,forest,38,20,40,1,0,CRITICAL,evacuate
+incendie — feu dans la forêt,fire,stormy,forest,40,19,40,1,0,CRITICAL,evacuate
+fumée — feu dans la forêt,fire,stormy,forest,36,16,40,1,0,CRITICAL,evacuate
+incendie signalé au camp,fire,stormy,forest,38,15,40,1,0,CRITICAL,evacuate
+feu — feu dans la forêt,fire,stormy,forest,36,18,40,1,0,CRITICAL,evacuate
+il y a de la fumée près du camp,fire,sunny,forest,35,25,15,0,0,CRITICAL,evacuate
+feu signalé au camp,fire,sunny,forest,33,30,15,0,0,CRITICAL,evacuate
+smoke — il y a de la fumée près du camp,fire,sunny,forest,35,29,15,0,0,CRITICAL,evacuate
+brûle — il y a de la fumée près du camp,fire,sunny,forest,38,22,15,0,0,CRITICAL,evacuate
+"il y a de la fumée près du camp, smoke",fire,sunny,forest,34,22,15,0,0,CRITICAL,evacuate
+un incendie s'est déclaré,fire,sunny,urban,32,30,20,1,0,CRITICAL,evacuate
+"un incendie s'est déclaré, fumée",fire,sunny,urban,29,26,20,1,0,CRITICAL,evacuate
+smoke — un incendie s'est déclaré,fire,sunny,urban,31,30,20,1,0,CRITICAL,evacuate
+brûle — un incendie s'est déclaré,fire,sunny,urban,34,32,20,1,0,CRITICAL,evacuate
+"un incendie s'est déclaré, incendie",fire,sunny,urban,29,33,20,1,0,CRITICAL,evacuate
+je vois des flammes dans les arbres,fire,cloudy,forest,36,22,30,1,0,CRITICAL,evacuate
+brûle signalé au camp,fire,cloudy,forest,37,22,30,1,0,CRITICAL,evacuate
+fumée signalé au camp,fire,cloudy,forest,33,17,30,1,0,CRITICAL,evacuate
+"je vois des flammes dans les arbres, fumée",fire,cloudy,forest,33,20,30,1,0,CRITICAL,evacuate
+"je vois des flammes dans les arbres, incendie",fire,cloudy,forest,35,24,30,1,0,CRITICAL,evacuate
+smoke detected near tents,fire,sunny,field,33,28,10,0,0,CRITICAL,evacuate
+fire — smoke detected near tents,fire,sunny,field,32,28,10,0,0,CRITICAL,evacuate
+fumée signalé au camp,fire,sunny,field,32,33,10,0,0,CRITICAL,evacuate
+incendie signalé au camp,fire,sunny,field,35,25,10,0,0,CRITICAL,evacuate
+fumée — smoke detected near tents,fire,sunny,field,33,29,10,0,0,CRITICAL,evacuate
+fire spreading fast,fire,stormy,forest,40,15,50,1,0,CRITICAL,evacuate
+brûle signalé au camp,fire,stormy,forest,42,18,50,1,0,CRITICAL,evacuate
+fumée signalé au camp,fire,stormy,forest,39,10,50,1,0,CRITICAL,evacuate
+fumée — fire spreading fast,fire,stormy,forest,43,15,50,1,0,CRITICAL,evacuate
+"fire spreading fast, smoke",fire,stormy,forest,37,13,50,1,0,CRITICAL,evacuate
+brûlure chez un scout,fire,sunny,urban,30,45,5,0,1,CRITICAL,evacuate
+fire — brûlure chez un scout,fire,sunny,urban,32,47,5,0,1,CRITICAL,evacuate
+smoke signalé au camp,fire,sunny,urban,30,42,5,0,1,CRITICAL,evacuate
+brûle — brûlure chez un scout,fire,sunny,urban,28,48,5,0,1,CRITICAL,evacuate
+brûle signalé au camp,fire,sunny,urban,31,46,5,0,1,CRITICAL,evacuate
+les tentes brûlent,fire,sunny,field,37,20,25,1,0,CRITICAL,evacuate
+"les tentes brûlent, smoke",fire,sunny,field,35,17,25,1,0,CRITICAL,evacuate
+burning — les tentes brûlent,fire,sunny,field,40,15,25,1,0,CRITICAL,evacuate
+incendie — les tentes brûlent,fire,sunny,field,39,17,25,1,0,CRITICAL,evacuate
+smoke signalé au camp,fire,sunny,field,34,21,25,1,0,CRITICAL,evacuate
+odeur de brûlé forte,fire,cloudy,forest,31,35,12,0,0,CRITICAL,evacuate
+smoke signalé au camp,fire,cloudy,forest,31,38,12,0,0,CRITICAL,evacuate
+brûle signalé au camp,fire,cloudy,forest,34,30,12,0,0,CRITICAL,evacuate
+incendie signalé au camp,fire,cloudy,forest,32,34,12,0,0,CRITICAL,evacuate
+fire — odeur de brûlé forte,fire,cloudy,forest,30,36,12,0,0,CRITICAL,evacuate
+flammes visibles côté est du camp,fire,sunny,forest,39,18,35,1,0,CRITICAL,evacuate
+"flammes visibles côté est du camp, flammes",fire,sunny,forest,36,17,35,1,0,CRITICAL,evacuate
+flammes signalé au camp,fire,sunny,forest,36,23,35,1,0,CRITICAL,evacuate
+brûle signalé au camp,fire,sunny,forest,40,22,35,1,0,CRITICAL,evacuate
+fumée — flammes visibles côté est du camp,fire,sunny,forest,38,15,35,1,0,CRITICAL,evacuate
+un scout se noie dans la rivière,drowning,cloudy,water,26,70,15,1,0,CRITICAL,water_rescue
+noie signalé au camp,drowning,cloudy,water,25,72,15,1,0,CRITICAL,water_rescue
+noie — un scout se noie dans la rivière,drowning,cloudy,water,25,69,15,1,0,CRITICAL,water_rescue
+rivière — un scout se noie dans la rivière,drowning,cloudy,water,24,74,15,1,0,CRITICAL,water_rescue
+noyade — un scout se noie dans la rivière,drowning,cloudy,water,28,72,15,1,0,CRITICAL,water_rescue
+drowning alert near the lake,drowning,sunny,water,28,65,5,1,0,CRITICAL,water_rescue
+noyade signalé au camp,drowning,sunny,water,31,62,5,1,0,CRITICAL,water_rescue
+eau signalé au camp,drowning,sunny,water,28,68,5,1,0,CRITICAL,water_rescue
+"drowning alert near the lake, eau",drowning,sunny,water,29,69,5,1,0,CRITICAL,water_rescue
+water — drowning alert near the lake,drowning,sunny,water,29,63,5,1,0,CRITICAL,water_rescue
+scout tombé à l'eau,drowning,rainy,water,22,80,20,1,0,CRITICAL,water_rescue
+"scout tombé à l'eau, lake",drowning,rainy,water,24,85,20,1,0,CRITICAL,water_rescue
+"scout tombé à l'eau, drowning",drowning,rainy,water,23,82,20,1,0,CRITICAL,water_rescue
+noyade — scout tombé à l'eau,drowning,rainy,water,20,76,20,1,0,CRITICAL,water_rescue
+drowning — scout tombé à l'eau,drowning,rainy,water,23,83,20,1,0,CRITICAL,water_rescue
+noyade en cours,drowning,cloudy,water,25,75,10,1,0,CRITICAL,water_rescue
+rivière signalé au camp,drowning,cloudy,water,23,70,10,1,0,CRITICAL,water_rescue
+noyade signalé au camp,drowning,cloudy,water,27,70,10,1,0,CRITICAL,water_rescue
+rivière — noyade en cours,drowning,cloudy,water,22,75,10,1,0,CRITICAL,water_rescue
+noyade signalé au camp,drowning,cloudy,water,23,74,10,1,0,CRITICAL,water_rescue
+quelqu'un se débat dans l'eau,drowning,sunny,water,27,68,8,1,0,CRITICAL,water_rescue
+nage — quelqu'un se débat dans l'eau,drowning,sunny,water,28,65,8,1,0,CRITICAL,water_rescue
+nage — quelqu'un se débat dans l'eau,drowning,sunny,water,30,70,8,1,0,CRITICAL,water_rescue
+water — quelqu'un se débat dans l'eau,drowning,sunny,water,24,64,8,1,0,CRITICAL,water_rescue
+"quelqu'un se débat dans l'eau, water",drowning,sunny,water,27,69,8,1,0,CRITICAL,water_rescue
+scout disparu près du lac,drowning,cloudy,water,24,72,5,0,0,CRITICAL,water_rescue
+nage signalé au camp,drowning,cloudy,water,21,77,5,0,0,CRITICAL,water_rescue
+noyade — scout disparu près du lac,drowning,cloudy,water,24,72,5,0,0,CRITICAL,water_rescue
+noyade — scout disparu près du lac,drowning,cloudy,water,22,70,5,0,0,CRITICAL,water_rescue
+nage — scout disparu près du lac,drowning,cloudy,water,24,69,5,0,0,CRITICAL,water_rescue
+enfant dans l'eau ne nage plus,drowning,sunny,water,29,60,3,1,0,CRITICAL,water_rescue
+"enfant dans l'eau ne nage plus, lake",drowning,sunny,water,27,56,3,1,0,CRITICAL,water_rescue
+nage signalé au camp,drowning,sunny,water,26,55,3,1,0,CRITICAL,water_rescue
+noie — enfant dans l'eau ne nage plus,drowning,sunny,water,32,58,3,1,0,CRITICAL,water_rescue
+"enfant dans l'eau ne nage plus, eau",drowning,sunny,water,29,62,3,1,0,CRITICAL,water_rescue
+water emergency at riverbank,drowning,rainy,water,21,85,25,1,0,CRITICAL,water_rescue
+"water emergency at riverbank, rivière",drowning,rainy,water,18,82,25,1,0,CRITICAL,water_rescue
+water — water emergency at riverbank,drowning,rainy,water,21,84,25,1,0,CRITICAL,water_rescue
+"water emergency at riverbank, nage",drowning,rainy,water,21,88,25,1,0,CRITICAL,water_rescue
+nage — water emergency at riverbank,drowning,rainy,water,19,84,25,1,0,CRITICAL,water_rescue
+SOS depuis la zone baignade,drowning,sunny,water,28,65,0,1,0,CRITICAL,water_rescue
+rivière — SOS depuis la zone baignade,drowning,sunny,water,29,68,0,1,0,CRITICAL,water_rescue
+noie signalé au camp,drowning,sunny,water,27,60,0,1,0,CRITICAL,water_rescue
+noie signalé au camp,drowning,sunny,water,28,68,0,1,0,CRITICAL,water_rescue
+eau — SOS depuis la zone baignade,drowning,sunny,water,29,61,0,1,0,CRITICAL,water_rescue
+scout vu pour la dernière fois près de l'eau,drowning,cloudy,water,23,78,12,0,0,CRITICAL,water_rescue
+eau — scout vu pour la dernière fois près de l'eau,drowning,cloudy,water,24,74,12,0,0,CRITICAL,water_rescue
+"scout vu pour la dernière fois près de l'eau, rivière",drowning,cloudy,water,20,82,12,0,0,CRITICAL,water_rescue
+rivière signalé au camp,drowning,cloudy,water,24,73,12,0,0,CRITICAL,water_rescue
+"scout vu pour la dernière fois près de l'eau, noyade",drowning,cloudy,water,25,82,12,0,0,CRITICAL,water_rescue
+scout collapsed on trail,collapsed,sunny,mountain,32,40,10,0,1,HIGH,first_aid
+inconscient signalé au camp,collapsed,sunny,mountain,31,39,10,0,1,HIGH,first_aid
+tombé signalé au camp,collapsed,sunny,mountain,34,40,10,0,1,HIGH,first_aid
+"scout collapsed on trail, tombé",collapsed,sunny,mountain,32,37,10,0,1,HIGH,first_aid
+fracture signalé au camp,collapsed,sunny,mountain,31,42,10,0,1,HIGH,first_aid
+un enfant est tombé et ne se relève pas,collapsed,sunny,forest,30,50,5,0,1,HIGH,first_aid
+collapsed — un enfant est tombé et ne se relève pas,collapsed,sunny,forest,27,52,5,0,1,HIGH,first_aid
+inconscient signalé au camp,collapsed,sunny,forest,27,46,5,0,1,HIGH,first_aid
+inconscient — un enfant est tombé et ne se relève pas,collapsed,sunny,forest,31,49,5,0,1,HIGH,first_aid
+"un enfant est tombé et ne se relève pas, tombé",collapsed,sunny,forest,27,48,5,0,1,HIGH,first_aid
+chute détectée par le dossard,collapsed,cloudy,mountain,25,55,15,0,1,HIGH,first_aid
+"chute détectée par le dossard, collapsed",collapsed,cloudy,mountain,23,57,15,0,1,HIGH,first_aid
+fall signalé au camp,collapsed,cloudy,mountain,27,54,15,0,1,HIGH,first_aid
+inconscient signalé au camp,collapsed,cloudy,mountain,26,50,15,0,1,HIGH,first_aid
+fracture signalé au camp,collapsed,cloudy,mountain,24,60,15,0,1,HIGH,first_aid
+scout inconscient,collapsed,sunny,field,33,35,8,1,1,HIGH,first_aid
+chute — scout inconscient,collapsed,sunny,field,32,31,8,1,1,HIGH,first_aid
+chute signalé au camp,collapsed,sunny,field,34,32,8,1,1,HIGH,first_aid
+"scout inconscient, collapsed",collapsed,sunny,field,34,33,8,1,1,HIGH,first_aid
+"scout inconscient, fracture",collapsed,sunny,field,31,40,8,1,1,HIGH,first_aid
+fall detected GPS sensor,collapsed,rainy,mountain,18,70,20,1,1,HIGH,first_aid
+"fall detected GPS sensor, fracture",collapsed,rainy,mountain,19,72,20,1,1,HIGH,first_aid
+collapsed — fall detected GPS sensor,collapsed,rainy,mountain,15,75,20,1,1,HIGH,first_aid
+"fall detected GPS sensor, blessé",collapsed,rainy,mountain,15,65,20,1,1,HIGH,first_aid
+collapsed — fall detected GPS sensor,collapsed,rainy,mountain,20,69,20,1,1,HIGH,first_aid
+blessure grave après chute,collapsed,sunny,mountain,28,45,12,0,1,HIGH,first_aid
+tombé signalé au camp,collapsed,sunny,mountain,28,48,12,0,1,HIGH,first_aid
+"blessure grave après chute, fracture",collapsed,sunny,mountain,29,40,12,0,1,HIGH,first_aid
+chute — blessure grave après chute,collapsed,sunny,mountain,30,42,12,0,1,HIGH,first_aid
+inconscient — blessure grave après chute,collapsed,sunny,mountain,31,45,12,0,1,HIGH,first_aid
+scout ne répond plus après chute,collapsed,cloudy,forest,22,60,10,1,1,HIGH,first_aid
+inconscient signalé au camp,collapsed,cloudy,forest,20,61,10,1,1,HIGH,first_aid
+tombé — scout ne répond plus après chute,collapsed,cloudy,forest,21,60,10,1,1,HIGH,first_aid
+fall — scout ne répond plus après chute,collapsed,cloudy,forest,21,58,10,1,1,HIGH,first_aid
+fracture — scout ne répond plus après chute,collapsed,cloudy,forest,24,56,10,1,1,HIGH,first_aid
+fracture suspectée,collapsed,sunny,mountain,29,40,7,0,1,HIGH,first_aid
+collapsed signalé au camp,collapsed,sunny,mountain,32,41,7,0,1,HIGH,first_aid
+inconscient signalé au camp,collapsed,sunny,mountain,27,38,7,0,1,HIGH,first_aid
+fall — fracture suspectée,collapsed,sunny,mountain,32,37,7,0,1,HIGH,first_aid
+blessé — fracture suspectée,collapsed,sunny,mountain,27,40,7,0,1,HIGH,first_aid
+scout à terre immobile,collapsed,cloudy,field,24,55,5,1,1,HIGH,first_aid
+"scout à terre immobile, fall",collapsed,cloudy,field,27,60,5,1,1,HIGH,first_aid
+fall signalé au camp,collapsed,cloudy,field,27,53,5,1,1,HIGH,first_aid
+collapsed — scout à terre immobile,collapsed,cloudy,field,27,51,5,1,1,HIGH,first_aid
+blessé — scout à terre immobile,collapsed,cloudy,field,27,57,5,1,1,HIGH,first_aid
+"accident de randonnée, scout blessé",collapsed,rainy,mountain,20,75,18,0,1,HIGH,first_aid
+"tombé — accident de randonnée, scout blessé",collapsed,rainy,mountain,23,77,18,0,1,HIGH,first_aid
+"accident de randonnée, scout blessé, collapsed",collapsed,rainy,mountain,23,73,18,0,1,HIGH,first_aid
+"tombé — accident de randonnée, scout blessé",collapsed,rainy,mountain,22,73,18,0,1,HIGH,first_aid
+"accident de randonnée, scout blessé, blessé",collapsed,rainy,mountain,19,71,18,0,1,HIGH,first_aid
+bagarre entre groupes de scouts,crowd_danger,sunny,urban,35,30,5,0,0,HIGH,crowd_control
+"bagarre entre groupes de scouts, bousculade",crowd_danger,sunny,urban,34,35,5,0,0,HIGH,crowd_control
+"bagarre entre groupes de scouts, altercation",crowd_danger,sunny,urban,37,33,5,0,0,HIGH,crowd_control
+foule — bagarre entre groupes de scouts,crowd_danger,sunny,urban,32,29,5,0,0,HIGH,crowd_control
+fight signalé au camp,crowd_danger,sunny,urban,34,25,5,0,0,HIGH,crowd_control
+foule dense et agitation,crowd_danger,sunny,field,38,25,3,0,0,HIGH,crowd_control
+bagarre signalé au camp,crowd_danger,sunny,field,38,25,3,0,0,HIGH,crowd_control
+"foule dense et agitation, crowd",crowd_danger,sunny,field,38,29,3,0,0,HIGH,crowd_control
+altercation — foule dense et agitation,crowd_danger,sunny,field,38,29,3,0,0,HIGH,crowd_control
+"foule dense et agitation, fight",crowd_danger,sunny,field,35,26,3,0,0,HIGH,crowd_control
+fight breaking out at camp,crowd_danger,sunny,urban,32,35,8,0,0,HIGH,crowd_control
+bagarre signalé au camp,crowd_danger,sunny,urban,35,38,8,0,0,HIGH,crowd_control
+crowd signalé au camp,crowd_danger,sunny,urban,34,40,8,0,0,HIGH,crowd_control
+"fight breaking out at camp, fight",crowd_danger,sunny,urban,32,31,8,0,0,HIGH,crowd_control
+"fight breaking out at camp, crowd",crowd_danger,sunny,urban,33,35,8,0,0,HIGH,crowd_control
+panique générale au camp,crowd_danger,stormy,urban,20,80,30,1,0,HIGH,crowd_control
+crowd — panique générale au camp,crowd_danger,stormy,urban,22,79,30,1,0,HIGH,crowd_control
+"panique générale au camp, altercation",crowd_danger,stormy,urban,22,81,30,1,0,HIGH,crowd_control
+"panique générale au camp, foule",crowd_danger,stormy,urban,22,79,30,1,0,HIGH,crowd_control
+altercation — panique générale au camp,crowd_danger,stormy,urban,18,81,30,1,0,HIGH,crowd_control
+bousculade violente,crowd_danger,sunny,field,36,28,5,0,0,HIGH,crowd_control
+"bousculade violente, crowd",crowd_danger,sunny,field,38,25,5,0,0,HIGH,crowd_control
+altercation signalé au camp,crowd_danger,sunny,field,35,29,5,0,0,HIGH,crowd_control
+altercation — bousculade violente,crowd_danger,sunny,field,35,27,5,0,0,HIGH,crowd_control
+"bousculade violente, fight",crowd_danger,sunny,field,39,32,5,0,0,HIGH,crowd_control
+agression signalée,crowd_danger,sunny,urban,31,40,6,0,0,HIGH,crowd_control
+altercation signalé au camp,crowd_danger,sunny,urban,30,42,6,0,0,HIGH,crowd_control
+"agression signalée, panique",crowd_danger,sunny,urban,33,38,6,0,0,HIGH,crowd_control
+"agression signalée, altercation",crowd_danger,sunny,urban,34,37,6,0,0,HIGH,crowd_control
+crowd — agression signalée,crowd_danger,sunny,urban,30,43,6,0,0,HIGH,crowd_control
+scouts en conflit physique,crowd_danger,cloudy,urban,27,50,4,0,0,HIGH,crowd_control
+crowd signalé au camp,crowd_danger,cloudy,urban,28,50,4,0,0,HIGH,crowd_control
+bagarre — scouts en conflit physique,crowd_danger,cloudy,urban,29,49,4,0,0,HIGH,crowd_control
+fight — scouts en conflit physique,crowd_danger,cloudy,urban,25,45,4,0,0,HIGH,crowd_control
+bagarre — scouts en conflit physique,crowd_danger,cloudy,urban,27,54,4,0,0,HIGH,crowd_control
+crowd stampede alert,crowd_danger,sunny,field,34,30,10,1,0,HIGH,crowd_control
+bousculade — crowd stampede alert,crowd_danger,sunny,field,34,31,10,1,0,HIGH,crowd_control
+crowd signalé au camp,crowd_danger,sunny,field,32,31,10,1,0,HIGH,crowd_control
+"crowd stampede alert, panique",crowd_danger,sunny,field,32,27,10,1,0,HIGH,crowd_control
+crowd signalé au camp,crowd_danger,sunny,field,31,26,10,1,0,HIGH,crowd_control
+"désordre grave, besoin d'aide",crowd_danger,sunny,urban,33,32,7,0,0,HIGH,crowd_control
+"désordre grave, besoin d'aide, bousculade",crowd_danger,sunny,urban,31,29,7,0,0,HIGH,crowd_control
+bousculade signalé au camp,crowd_danger,sunny,urban,34,34,7,0,0,HIGH,crowd_control
+bagarre signalé au camp,crowd_danger,sunny,urban,31,28,7,0,0,HIGH,crowd_control
+"panique — désordre grave, besoin d'aide",crowd_danger,sunny,urban,36,34,7,0,0,HIGH,crowd_control
+altercation violente entre adolescents,crowd_danger,cloudy,field,28,45,5,0,0,HIGH,crowd_control
+crowd signalé au camp,crowd_danger,cloudy,field,29,49,5,0,0,HIGH,crowd_control
+"altercation violente entre adolescents, foule",crowd_danger,cloudy,field,29,48,5,0,0,HIGH,crowd_control
+panique signalé au camp,crowd_danger,cloudy,field,28,42,5,0,0,HIGH,crowd_control
+"altercation violente entre adolescents, crowd",crowd_danger,cloudy,field,28,44,5,0,0,HIGH,crowd_control
+scout perdu en forêt,isolated,cloudy,forest,22,60,5,0,0,MEDIUM,search_rescue
+seul signalé au camp,isolated,cloudy,forest,21,63,5,0,0,MEDIUM,search_rescue
+missing signalé au camp,isolated,cloudy,forest,20,59,5,0,0,MEDIUM,search_rescue
+missing — scout perdu en forêt,isolated,cloudy,forest,24,59,5,0,0,MEDIUM,search_rescue
+"scout perdu en forêt, seul",isolated,cloudy,forest,21,60,5,0,0,MEDIUM,search_rescue
+un enfant ne répond plus à l'appel,isolated,rainy,forest,18,80,15,0,0,MEDIUM,search_rescue
+disparu — un enfant ne répond plus à l'appel,isolated,rainy,forest,16,78,15,0,0,MEDIUM,search_rescue
+alone signalé au camp,isolated,rainy,forest,16,78,15,0,0,MEDIUM,search_rescue
+"un enfant ne répond plus à l'appel, disparu",isolated,rainy,forest,18,80,15,0,0,MEDIUM,search_rescue
+"un enfant ne répond plus à l'appel, missing",isolated,rainy,forest,15,78,15,0,0,MEDIUM,search_rescue
+"scout isolated, low battery SOS",isolated,cloudy,mountain,15,70,10,1,0,MEDIUM,search_rescue
+"scout isolated, low battery SOS, alone",isolated,cloudy,mountain,18,74,10,1,0,MEDIUM,search_rescue
+perdu signalé au camp,isolated,cloudy,mountain,15,72,10,1,0,MEDIUM,search_rescue
+"scout isolated, low battery SOS, perdu",isolated,cloudy,mountain,14,71,10,1,0,MEDIUM,search_rescue
+alone signalé au camp,isolated,cloudy,mountain,17,73,10,1,0,MEDIUM,search_rescue
+GPS montre scout seul à 500m,isolated,sunny,forest,25,55,8,0,0,MEDIUM,search_rescue
+"GPS montre scout seul à 500m, seul",isolated,sunny,forest,23,54,8,0,0,MEDIUM,search_rescue
+"GPS montre scout seul à 500m, alone",isolated,sunny,forest,22,56,8,0,0,MEDIUM,search_rescue
+manquant signalé au camp,isolated,sunny,forest,27,56,8,0,0,MEDIUM,search_rescue
+"GPS montre scout seul à 500m, isolé",isolated,sunny,forest,23,59,8,0,0,MEDIUM,search_rescue
+scout manquant depuis 30 minutes,isolated,cloudy,mountain,20,65,12,0,0,MEDIUM,search_rescue
+"scout manquant depuis 30 minutes, perdu",isolated,cloudy,mountain,21,69,12,0,0,MEDIUM,search_rescue
+perdu — scout manquant depuis 30 minutes,isolated,cloudy,mountain,22,66,12,0,0,MEDIUM,search_rescue
+"scout manquant depuis 30 minutes, isolé",isolated,cloudy,mountain,18,60,12,0,0,MEDIUM,search_rescue
+"scout manquant depuis 30 minutes, SOS",isolated,cloudy,mountain,19,63,12,0,0,MEDIUM,search_rescue
+enfant séparé du groupe,isolated,rainy,forest,17,75,20,0,0,MEDIUM,search_rescue
+"enfant séparé du groupe, missing",isolated,rainy,forest,16,76,20,0,0,MEDIUM,search_rescue
+"enfant séparé du groupe, SOS",isolated,rainy,forest,16,71,20,0,0,MEDIUM,search_rescue
+missing — enfant séparé du groupe,isolated,rainy,forest,19,78,20,0,0,MEDIUM,search_rescue
+"enfant séparé du groupe, perdu",isolated,rainy,forest,15,80,20,0,0,MEDIUM,search_rescue
+"scout alone at night, no response",isolated,cloudy,mountain,12,80,5,1,0,MEDIUM,search_rescue
+disparu signalé au camp,isolated,cloudy,mountain,9,75,5,1,0,MEDIUM,search_rescue
+"seul — scout alone at night, no response",isolated,cloudy,mountain,15,75,5,1,0,MEDIUM,search_rescue
+"isolé — scout alone at night, no response",isolated,cloudy,mountain,10,82,5,1,0,MEDIUM,search_rescue
+disparu signalé au camp,isolated,cloudy,mountain,10,82,5,1,0,MEDIUM,search_rescue
+signal SOS depuis zone isolée,isolated,stormy,mountain,14,85,25,1,0,MEDIUM,search_rescue
+"signal SOS depuis zone isolée, SOS",isolated,stormy,mountain,12,89,25,1,0,MEDIUM,search_rescue
+disparu — signal SOS depuis zone isolée,isolated,stormy,mountain,13,81,25,1,0,MEDIUM,search_rescue
+"signal SOS depuis zone isolée, perdu",isolated,stormy,mountain,15,90,25,1,0,MEDIUM,search_rescue
+"signal SOS depuis zone isolée, alone",isolated,stormy,mountain,16,83,25,1,0,MEDIUM,search_rescue
+scout disparu depuis 1h,isolated,rainy,forest,19,72,18,0,0,MEDIUM,search_rescue
+disparu signalé au camp,isolated,rainy,forest,21,77,18,0,0,MEDIUM,search_rescue
+seul — scout disparu depuis 1h,isolated,rainy,forest,21,71,18,0,0,MEDIUM,search_rescue
+disparu signalé au camp,isolated,rainy,forest,22,67,18,0,0,MEDIUM,search_rescue
+manquant signalé au camp,isolated,rainy,forest,19,77,18,0,0,MEDIUM,search_rescue
+"batterie critique, scout seul",isolated,cloudy,forest,16,68,6,1,0,MEDIUM,search_rescue
+"manquant — batterie critique, scout seul",isolated,cloudy,forest,17,73,6,1,0,MEDIUM,search_rescue
+"manquant — batterie critique, scout seul",isolated,cloudy,forest,19,69,6,1,0,MEDIUM,search_rescue
+"missing — batterie critique, scout seul",isolated,cloudy,forest,16,68,6,1,0,MEDIUM,search_rescue
+missing signalé au camp,isolated,cloudy,forest,14,69,6,1,0,MEDIUM,search_rescue

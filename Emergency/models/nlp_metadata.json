@@ -1,0 +1,29 @@
+{
+  "alert_classes": [
+    "collapsed",
+    "crowd_danger",
+    "drowning",
+    "fire",
+    "isolated"
+  ],
+  "urgency_classes": [
+    "CRITICAL",
+    "HIGH",
+    "MEDIUM"
+  ],
+  "action_classes": [
+    "crowd_control",
+    "evacuate",
+    "first_aid",
+    "search_rescue",
+    "water_rescue"
+  ],
+  "numeric_cols": [
+    "temperature",
+    "humidity",
+    "wind_speed",
+    "sos_active",
+    "fall_detected"
+  ],
+  "tfidf_features": 699
+}

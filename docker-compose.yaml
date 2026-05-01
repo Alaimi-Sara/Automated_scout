@@ -1,0 +1,289 @@
+services:
+
+  # ════════════════════════════════════════════
+  # ACTIVITIES — :8001
+  # ════════════════════════════════════════════
+  api-activities:
+    build:
+      context: ./Activities
+      dockerfile: Dockerfile
+    container_name: api-activities
+    ports:
+      - "8001:8000"
+    volumes:
+      - ./Activities/models:/app/models
+      - ./logs/activities:/app/logs
+    environment:
+      - MLFLOW_TRACKING_URI=http://mlflow:5000
+      - PROJECT_NAME=activities
+    restart: always
+    depends_on:
+      - mlflow
+    networks:
+      - scout-network
+
+  trainer-activities:
+    build:
+      context: ./Activities
+      dockerfile: Dockerfile
+    container_name: trainer-activities
+    command: python train.py
+    volumes:
+      - ./Activities/models:/app/models
+      - ./logs/activities:/app/logs
+    environment:
+      - MLFLOW_TRACKING_URI=http://mlflow:5000
+      - MODELS_DIR=/app/models
+    depends_on:
+      - mlflow
+    networks:
+      - scout-network
+
+  # ════════════════════════════════════════════
+  # ENVIRONMENT — :8002
+  # ════════════════════════════════════════════
+  api-environment:
+    build:
+      context: ./Environment
+      dockerfile: Dockerfile
+    container_name: api-environment
+    ports:
+      - "8002:8000"
+    volumes:
+      - ./Environment/models:/app/models
+      - ./logs/environment:/app/logs
+    environment:
+      - MLFLOW_TRACKING_URI=http://mlflow:5000
+      - PROJECT_NAME=environment
+    restart: always
+    depends_on:
+      - mlflow
+    networks:
+      - scout-network
+
+  trainer-environment:
+    build:
+      context: ./Environment
+      dockerfile: Dockerfile
+    container_name: trainer-environment
+    command: python train.py
+    volumes:
+      - ./Environment/models:/app/models
+      - ./logs/environment:/app/logs
+    environment:
+      - MLFLOW_TRACKING_URI=http://mlflow:5000
+      - MODELS_DIR=/app/models
+    depends_on:
+      - mlflow
+    networks:
+      - scout-network
+
+  # ════════════════════════════════════════════
+  # FIDELISATION — :8003
+  # ════════════════════════════════════════════
+  api-fidelisation:
+    build:
+      context: ./Fidelisation
+      dockerfile: Dockerfile
+    container_name: api-fidelisation
+    ports:
+      - "8003:8000"
+    volumes:
+      - ./Fidelisation/models:/app/models
+      - ./Fidelisation/data:/app/data
+      - ./logs/fidelisation:/app/logs
+    environment:
+      - MLFLOW_TRACKING_URI=http://mlflow:5000
+      - PROJECT_NAME=fidelisation
+    restart: always
+    depends_on:
+      - mlflow
+    networks:
+      - scout-network
+
+  trainer-fidelisation:
+    build:
+      context: ./Fidelisation
+      dockerfile: Dockerfile
+    container_name: trainer-fidelisation
+    command: python train.py
+    volumes:
+      - ./Fidelisation/models:/app/models
+      - ./Fidelisation/data:/app/data
+      - ./logs/fidelisation:/app/logs
+    environment:
+      - MLFLOW_TRACKING_URI=http://mlflow:5000
+      - MODELS_DIR=/app/models
+    depends_on:
+      - mlflow
+    networks:
+      - scout-network
+
+  # ════════════════════════════════════════════
+  # SPONSORING — :8004
+  # ════════════════════════════════════════════
+  api-sponsoring:
+    build:
+      context: ./Sponsoring
+      dockerfile: Dockerfile
+    container_name: api-sponsoring
+    ports:
+      - "8004:8000"
+    volumes:
+      - ./Sponsoring/models:/app/models
+      - ./logs/sponsoring:/app/logs
+    environment:
+      - MLFLOW_TRACKING_URI=http://mlflow:5000
+      - PROJECT_NAME=sponsoring
+      - MODELS_DIR=/app/models
+    restart: always
+    depends_on:
+      - mlflow
+    networks:
+      - scout-network
+
+  trainer-sponsoring:
+    build:
+      context: ./Sponsoring
+      dockerfile: Dockerfile
+    container_name: trainer-sponsoring
+    command: python train.py
+    volumes:
+      - ./Sponsoring/models:/app/models
+      - ./logs/sponsoring:/app/logs
+    environment:
+      - MLFLOW_TRACKING_URI=http://mlflow:5000
+      - MODELS_DIR=/app/models
+    depends_on:
+      - mlflow
+    networks:
+      - scout-network
+
+  # ════════════════════════════════════════════
+  # BUDGET — :8005
+  # ════════════════════════════════════════════
+  api-budget:
+    build:
+      context: ./Budget
+      dockerfile: Dockerfile
+    container_name: api-budget
+    ports:
+      - "8005:8000"
+    volumes:
+      - ./Budget/models:/app/models
+      - ./logs/budget:/app/logs
+    environment:
+      - MLFLOW_TRACKING_URI=http://mlflow:5000
+      - PROJECT_NAME=budget
+      - MODELS_DIR=/app/models
+    restart: always
+    depends_on:
+      - mlflow
+    networks:
+      - scout-network
+
+  trainer-budget:
+    build:
+      context: ./Budget
+      dockerfile: Dockerfile
+    container_name: trainer-budget
+    command: python train.py
+    volumes:
+      - ./Budget/models:/app/models
+      - ./logs/budget:/app/logs
+    environment:
+      - MLFLOW_TRACKING_URI=http://mlflow:5000
+      - MODELS_DIR=/app/models
+    depends_on:
+      - mlflow
+    networks:
+      - scout-network
+
+  # ════════════════════════════════════════════
+  # EMERGENCY — :8006
+  # ════════════════════════════════════════════
+  api-emergency:
+    build:
+      context: ./Emergency
+      dockerfile: Dockerfile
+    container_name: api-emergency
+    ports:
+      - "8006:8000"
+    volumes:
+      - ./Emergency/models:/app/models
+      - ./logs/emergency:/app/logs
+    environment:
+      - MLFLOW_TRACKING_URI=http://mlflow:5000
+      - PROJECT_NAME=emergency
+      - MODELS_DIR=/app/models
+    restart: always
+    depends_on:
+      - mlflow
+    networks:
+      - scout-network
+
+  trainer-emergency:
+    build:
+      context: ./Emergency
+      dockerfile: Dockerfile
+    container_name: trainer-emergency
+    command: python retrain.py
+    volumes:
+      - ./Emergency/models:/app/models
+      - ./logs/emergency:/app/logs
+    environment:
+      - MLFLOW_TRACKING_URI=http://mlflow:5000
+      - MODELS_DIR=/app/models
+    depends_on:
+      - mlflow
+    networks:
+      - scout-network
+
+  # ════════════════════════════════════════════
+  # MLFLOW CENTRAL — :5001
+  # ════════════════════════════════════════════
+  mlflow:
+    image: ghcr.io/mlflow/mlflow:v2.11.1
+    container_name: mlflow
+    ports:
+      - "5001:5000"
+    volumes:
+      - ./mlflow:/mlflow
+    command: >
+      mlflow server
+      --host 0.0.0.0
+      --port 5000
+      --default-artifact-root /mlflow/artifacts
+      --backend-store-uri sqlite:///mlflow/mlflow.db
+    restart: always
+    networks:
+      - scout-network
+
+  # ════════════════════════════════════════════
+  # N8N CENTRAL — :5678
+  # ════════════════════════════════════════════
+  n8n:
+    image: n8nio/n8n
+    container_name: n8n
+    ports:
+      - "5678:5678"
+    environment:
+      - N8N_BASIC_AUTH_ACTIVE=true
+      - N8N_BASIC_AUTH_USER=admin
+      - N8N_BASIC_AUTH_PASSWORD=scout2024
+      - GENERIC_TIMEZONE=Africa/Tunis
+      - WEBHOOK_URL=http://localhost:5678/
+    volumes:
+      - n8n_data:/home/node/.n8n
+    depends_on:
+      - mlflow
+    restart: always
+    networks:
+      - scout-network
+
+networks:
+  scout-network:
+    driver: bridge
+
+volumes:
+  n8n_data:

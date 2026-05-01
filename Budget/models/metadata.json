@@ -1,0 +1,44 @@
+{
+  "N": 57,
+  "n_train": 45,
+  "n_test": 12,
+  "best_order": [
+    0,
+    1,
+    1
+  ],
+  "best_model": "SARIMA",
+  "series_mean": 177.19192959969504,
+  "series_std": 212.91365167495792,
+  "dates_start": "2025-01-05 00:00:00",
+  "dates_freq": "W",
+  "le_cat_classes": [
+    "دورة تدريبية",
+    "غير مصنف",
+    "فعالية كشفية",
+    "مراسم تكريم أو تعزية",
+    "نشاط بيئي",
+    "نشاط تربوي",
+    "نشاط تضامني",
+    "نشاط تواصلي"
+  ],
+  "le_unit_classes": [
+    "الأشبال",
+    "الجوالة",
+    "الدليلات",
+    "الزهرات",
+    "الكشافة",
+    "المرشدات"
+  ],
+  "features_sel": [
+    "planned_budget",
+    "category_enc",
+    "unit_enc",
+    "budget_gap",
+    "log_planned"
+  ],
+  "scout_seasons": [
+    "Saison 2025-2026",
+    "Saison 2026-2027"
+  ]
+}

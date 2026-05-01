@@ -1,0 +1,76 @@
+{
+  "best_classifier": "Decision Tree",
+  "features": [
+    "planned_budget",
+    "exec_mean_history",
+    "exec_drift",
+    "budget_growth_rate",
+    "quarter_risk_weight",
+    "weighted_exec",
+    "planning_gap",
+    "category_enc",
+    "unit_enc",
+    "season_enc",
+    "quarter"
+  ],
+  "contamination": 0.4,
+  "thresholds": {
+    "p33": 4.76,
+    "p66": 19.44
+  },
+  "signal_weights": {
+    "isolation_forest": 0.6,
+    "classifier": 0.4
+  },
+  "quarter_weights": {
+    "1": 0.5,
+    "2": 0.7,
+    "3": 0.9,
+    "4": 1.2
+  },
+  "n_train": 42,
+  "n_test": 15,
+  "n_flagged": 45,
+  "metrics": {
+    "decision_tree": {
+      "Modèle": "Decision Tree",
+      "Accuracy": 100.0,
+      "Precision": 100.0,
+      "Recall": 100.0,
+      "F1-Score": 100.0,
+      "ROC-AUC": 100.0
+    },
+    "random_forest": {
+      "Modèle": "Random Forest",
+      "Accuracy": 100.0,
+      "Precision": 100.0,
+      "Recall": 100.0,
+      "F1-Score": 100.0,
+      "ROC-AUC": 100.0
+    }
+  },
+  "label_classes": {
+    "category": [
+      "دورة تدريبية",
+      "غير مصنف",
+      "فعالية كشفية",
+      "مراسم تكريم أو تعزية",
+      "نشاط بيئي",
+      "نشاط تربوي",
+      "نشاط تضامني",
+      "نشاط تواصلي"
+    ],
+    "unit_type": [
+      "الأشبال",
+      "الجوالة",
+      "الدليلات",
+      "الزهرات",
+      "الكشافة",
+      "المرشدات"
+    ],
+    "season": [
+      "Saison 2025-2026",
+      "Saison 2026-2027"
+    ]
+  }
+}
