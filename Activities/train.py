@@ -111,7 +111,7 @@ def run1_lsa_kmeans(texts, n_components=80, n_clusters=4):
         joblib.dump(tfidf, MODELS_DIR / "tfidf.pkl")
         joblib.dump(svd,   MODELS_DIR / "svd.pkl")
         joblib.dump(km,    MODELS_DIR / "kmeans.pkl")
-        
+        np.save(MODELS_DIR / "emb_tn.npy", X_lsa)
 
         # ── Artifacts ─────────────────────────
         mlflow.log_artifact(str(MODELS_DIR / "tfidf.pkl"),  "models")

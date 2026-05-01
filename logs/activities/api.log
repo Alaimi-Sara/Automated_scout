@@ -73,3 +73,976 @@
 2026-05-01 14:33:39,517 | INFO | ✅ Tous les modèles chargés
 2026-05-01 14:37:05,660 | WARNING | ⚠️ MLflow non disponible : Cannot set a deleted experiment 'scout-predictions' as the active experiment. You can restore the experiment, or permanently delete the experiment to create a new one.
 2026-05-01 14:37:10,655 | INFO | ✅ Tous les modèles chargés
+2026-05-01 14:39:14,513 | WARNING | ⚠️ MLflow non disponible : Cannot set a deleted experiment 'scout-predictions' as the active experiment. You can restore the experiment, or permanently delete the experiment to create a new one.
+2026-05-01 14:39:16,823 | INFO | ✅ Tous les modèles chargés
+2026-05-01 20:44:32,764 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:32,769 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:32,769 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:32,769 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:32,770 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:32,772 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:32,772 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:32,782 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:32,789 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:32,799 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:32,806 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:32,813 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:32,818 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:32,823 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:32,831 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:32,835 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:32,847 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:32,859 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:32,877 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:32,888 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:32,903 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:32,922 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:32,934 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:32,945 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:32,968 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:32,976 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:32,985 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:33,000 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:33,011 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:33,024 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:33,033 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:33,042 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:33,053 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:33,065 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:33,071 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:33,082 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:33,097 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:33,103 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:33,116 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:33,122 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:33,285 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:33,291 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:33,314 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:33,318 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:33,329 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:33,345 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:33,348 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:33,363 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:33,368 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:33,389 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:33,412 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:33,416 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:33,417 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:33,431 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:33,444 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:33,462 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:44:33,449 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,063 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,179 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,202 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,203 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,208 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,222 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,252 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,257 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,267 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,275 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,301 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,315 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,321 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,329 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,371 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,384 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,388 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,406 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,438 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,443 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,454 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,457 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,460 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,484 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,488 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,493 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,501 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,506 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,511 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,520 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,524 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,529 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,536 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,541 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,551 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,554 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,558 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,564 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,573 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,576 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,586 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,612 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,619 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,624 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,708 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,733 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,749 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,761 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,762 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,765 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,769 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,782 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,783 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,793 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,787 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,797 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 20:49:43,801 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:12,587 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:12,588 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:12,588 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:12,593 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:12,615 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:12,626 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:12,640 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:12,649 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:12,669 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:12,670 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:12,684 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:12,702 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:12,709 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:12,722 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:12,728 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:12,743 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:12,755 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:12,761 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:12,775 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:12,788 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:12,793 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:12,806 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:12,820 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:12,832 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:12,850 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:12,860 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:12,893 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:12,906 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:12,911 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:12,975 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:12,976 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:13,016 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:13,021 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:13,031 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:13,038 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:13,054 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:13,068 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:13,074 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:13,080 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:13,088 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:13,201 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:13,218 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:13,250 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:13,265 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:13,281 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:13,284 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:13,315 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:13,319 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:13,322 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:13,323 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:13,331 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:13,346 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:13,350 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:13,354 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:13,362 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:13,365 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:02:13,389 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,517 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,523 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,525 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,527 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,531 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,540 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,542 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,546 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,577 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,558 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,552 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,597 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,614 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,616 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,626 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,629 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,632 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,646 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,648 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,656 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,662 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,669 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,678 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,682 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,688 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,699 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,707 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,713 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,720 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,726 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,731 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,739 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,744 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,750 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,757 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,761 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,765 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,771 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,776 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,790 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,821 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,862 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,866 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,867 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,874 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,885 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,889 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,890 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,892 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,925 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,928 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,931 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,937 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,943 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,946 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,949 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:08:40,953 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:20,797 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:20,826 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:20,830 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:20,841 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:20,845 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:20,850 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:20,877 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:20,878 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:20,907 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:20,914 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:20,918 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:20,931 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:20,942 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:20,945 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:20,959 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:20,963 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:20,967 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:20,993 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:20,996 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,003 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,019 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,023 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,247 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,053 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,068 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,074 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,079 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,083 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,093 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,097 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,109 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,112 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,113 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,117 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,119 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,123 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,130 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,143 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,148 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,157 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,208 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,212 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,226 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,240 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,244 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,036 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,259 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,263 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,279 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,295 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,312 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,342 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,358 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,362 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,376 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,390 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:11:21,393 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,167 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,173 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,185 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,190 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,231 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,236 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,242 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,259 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,263 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,271 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,288 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,289 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,320 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,325 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,369 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,370 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,436 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,464 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,469 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,505 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,518 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,520 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,520 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,521 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,522 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,527 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,531 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,537 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,553 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,570 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,604 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,604 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,610 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,625 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,640 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,642 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,646 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,665 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,672 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,687 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,714 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,720 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,770 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,786 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,791 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,806 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,822 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,826 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,844 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,850 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,896 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,914 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,937 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,946 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,947 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,951 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:25:51,964 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:05,803 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:05,804 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:05,823 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:05,855 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:05,945 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:05,911 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:05,913 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:05,928 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:05,936 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:05,898 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,003 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,064 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,105 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,105 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,109 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,122 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:07,079 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,190 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,207 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,230 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,246 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,276 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,278 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,318 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,398 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,414 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,464 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,494 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,423 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,449 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,496 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,519 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,531 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,559 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,563 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,566 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,568 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,645 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,731 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,812 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,910 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,943 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,945 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,956 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,999 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:07,065 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:06,190 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:07,097 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:07,098 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:07,142 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:07,161 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:07,161 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:07,175 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:07,235 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:07,299 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:07,356 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:07,356 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,030 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,042 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,046 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,052 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,059 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,062 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,066 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,078 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,079 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,091 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,096 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,110 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,111 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,124 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,128 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,132 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,144 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,176 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,162 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,167 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,159 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,183 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,283 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,198 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,194 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,213 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,215 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,219 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,230 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,234 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,239 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,245 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,248 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,263 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,266 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,267 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,279 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,192 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,292 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,294 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,359 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,378 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,393 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,397 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,400 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,405 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,427 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,447 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,443 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,456 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,461 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,477 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,480 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,481 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,482 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,469 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:29:30,492 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,348 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,350 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,348 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,383 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,394 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,410 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,414 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,426 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,430 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,445 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,459 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,484 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,497 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,500 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,513 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,516 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,530 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,531 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,546 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,563 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,566 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,596 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,596 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,626 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,780 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,649 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,654 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,667 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,683 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,699 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,715 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,720 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,739 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,743 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,761 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,777 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,952 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,977 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,794 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,810 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,890 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,923 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,629 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,951 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,973 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:58,784 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:59,229 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:59,231 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:59,231 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:59,232 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:59,232 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:59,262 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:59,264 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:59,343 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:59,342 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:59,468 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:32:59,470 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,445 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,456 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,461 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,465 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,480 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,484 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,514 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,519 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,547 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,549 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,550 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,569 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,576 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,586 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,605 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,645 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,647 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,662 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,665 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,666 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,680 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,739 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,758 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,768 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,769 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,771 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,776 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,783 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,806 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,809 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,818 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,825 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,833 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,839 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,854 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,855 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,870 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,876 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,890 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,907 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,926 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,926 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,939 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,941 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,951 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,956 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,971 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,972 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:01,999 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:02,086 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:02,091 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:02,105 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:02,121 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:02,132 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:02,147 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:02,153 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:53:02,161 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,012 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,029 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,038 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,047 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,073 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,077 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,096 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,112 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,113 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,131 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,137 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,145 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,201 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,202 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,207 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,215 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,220 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,228 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,244 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,262 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,265 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,282 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,282 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,299 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,329 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,329 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,334 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,345 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,362 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,376 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,383 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,395 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,409 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,420 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,428 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,445 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,472 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,477 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,495 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,666 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,683 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,687 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,716 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,731 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,748 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,766 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,773 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,789 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:08,056 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,950 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,950 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:08,003 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:08,011 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:08,025 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:08,042 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:08,042 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:07,932 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,360 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,420 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,428 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,436 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,437 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,444 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,462 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,472 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,479 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,493 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,497 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,507 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,514 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,522 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,540 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,549 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,552 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,560 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,614 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,619 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,635 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,636 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,636 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,642 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,679 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,680 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,686 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,697 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,703 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,713 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,719 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,729 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:28,036 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,757 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,764 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,762 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,780 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,781 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,785 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,802 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,912 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,917 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,969 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,995 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:28,004 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:28,018 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:28,022 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:28,044 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:27,736 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:28,045 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:28,052 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:28,053 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:28,055 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:28,056 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:28,072 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:28,075 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:57:28,075 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:52,742 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:52,751 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:52,759 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:52,768 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:52,778 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:52,785 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:52,809 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:52,812 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:52,833 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:52,838 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:52,849 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:52,856 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:52,865 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:52,890 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:52,873 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:52,936 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:52,943 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:52,932 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:52,964 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:52,965 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,020 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,020 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,021 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,048 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,053 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,067 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,072 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,090 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,093 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,108 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,113 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,125 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,130 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,322 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,154 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,161 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,172 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,177 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,190 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,193 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,210 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,216 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,225 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,242 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,524 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,251 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,259 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,275 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,285 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,139 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,330 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,380 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,394 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,396 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,460 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,481 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:58:53,247 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,601 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,603 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,605 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,608 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,613 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,619 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,621 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,624 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,626 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,642 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,644 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,646 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,659 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,660 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,664 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,666 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,667 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,672 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,683 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,686 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,693 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,695 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,700 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,704 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,706 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,708 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,711 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,713 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,715 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,728 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,731 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,734 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,735 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,737 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,746 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,747 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,750 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,753 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,756 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,765 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,769 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,783 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,787 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,789 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,803 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,820 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,828 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,825 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,834 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,838 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,840 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,849 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,853 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,856 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,866 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,871 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 21:59:01,885 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,111 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,112 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,133 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,181 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,311 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,277 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,356 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,360 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,363 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,499 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,398 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,400 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,437 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,380 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,548 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,579 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,615 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,634 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,649 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,650 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,910 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,684 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,738 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,760 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,778 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,807 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,824 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,842 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,849 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,863 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,863 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,880 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,885 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,901 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,654 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,900 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,899 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,918 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,918 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:08,922 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:09,028 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:09,072 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:09,076 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:09,076 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:09,092 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:09,108 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:09,113 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:09,130 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:09,135 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:09,163 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:09,175 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:09,177 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:09,182 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:09,193 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:09,198 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:09,212 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:01:09,244 | ERROR | ERREUR /predict/full | Incompatible dimension for X and Y matrices: X.shape[1] == 25 while Y.shape[1] == 80
+2026-05-01 22:06:22,671 | WARNING | ⚠️ MLflow non disponible : Cannot set a deleted experiment 'scout-predictions' as the active experiment. You can restore the experiment, or permanently delete the experiment to create a new one.
+2026-05-01 22:06:23,969 | INFO | ✅ Tous les modèles chargés
+2026-05-01 22:09:05,226 | INFO | FULL | Cérémonie de condoléances | score=0.0245
+2026-05-01 22:09:05,269 | INFO | FULL | اشبال الكروان | score=0.6
+2026-05-01 22:09:05,285 | INFO | FULL | اليوم الخامس | score=0.6
+2026-05-01 22:09:05,285 | INFO | FULL | Nouvelle aventure | score=0.0197
+2026-05-01 22:09:05,309 | INFO | FULL | اليوم الخامس | score=0.6
+2026-05-01 22:09:05,321 | INFO | FULL | اطار اليوم | score=0.6
+2026-05-01 22:09:05,390 | INFO | FULL | اليوم الرابع | score=0.6
+2026-05-01 22:09:05,402 | INFO | FULL | مشاركه زهرات | score=0.6
+2026-05-01 22:09:05,467 | INFO | FULL | مشاركه مرشدات | score=0.6
+2026-05-01 22:09:05,468 | INFO | FULL | Célébration du jour commémoratif | score=0.0199
+2026-05-01 22:09:05,512 | INFO | FULL | الفتره المسائيه | score=0.6
+2026-05-01 22:09:05,521 | INFO | FULL | اليوم الثاني | score=0.6
+2026-05-01 22:09:05,538 | INFO | FULL | اليوم الاول | score=0.6
+2026-05-01 22:09:05,565 | INFO | FULL | الاشبال عالم | score=0.6
+2026-05-01 22:09:05,601 | INFO | FULL | انطلقت المغامره | score=0.6
+2026-05-01 22:09:05,613 | INFO | FULL | Célébration du jour commémoratif | score=0.0199
+2026-05-01 22:09:05,773 | INFO | FULL | يقترب الموعد | score=0.6
+2026-05-01 22:09:05,778 | INFO | FULL | Activités internationales | score=0.016
+2026-05-01 22:09:05,783 | INFO | FULL | موعد الانطلاق | score=0.6
+2026-05-01 22:09:05,790 | INFO | FULL | ميساج مايعرفش | score=0.6
+2026-05-01 22:09:05,806 | INFO | FULL | Célébration du jour commémoratif | score=0.0199
+2026-05-01 22:09:05,916 | INFO | FULL | Réunion de partenariat | score=0.0245
+2026-05-01 22:09:05,994 | INFO | FULL | انتم مستعدون | score=0.6
+2026-05-01 22:09:06,009 | INFO | FULL | تهنئه الاضحى | score=0.6
+2026-05-01 22:09:06,011 | INFO | FULL | جويله الحياه | score=0.6
+2026-05-01 22:09:06,035 | INFO | FULL | Participations mondiales | score=0.6
+2026-05-01 22:09:06,077 | INFO | FULL | Ambiance riche | score=0.6
+2026-05-01 22:09:06,094 | INFO | FULL | الام مدرسه | score=0.6
+2026-05-01 22:09:06,149 | INFO | FULL | Activité castors | score=0.0205
+2026-05-01 22:09:06,151 | INFO | FULL | الاحتفال باليوم | score=0.6
+2026-05-01 22:09:06,152 | INFO | FULL | ابناء عشيرتي | score=0.6
+2026-05-01 22:09:06,156 | INFO | FULL | احلى تحيه | score=0.6
+2026-05-01 22:09:06,162 | INFO | FULL | فوائد الاشتراك | score=0.6
+2026-05-01 22:09:06,162 | INFO | FULL | الفصل الثاني | score=0.6
+2026-05-01 22:09:06,178 | INFO | FULL | شاركه الكشاف | score=0.6
+2026-05-01 22:09:06,210 | INFO | FULL | Activité leadership | score=0.1453
+2026-05-01 22:09:06,258 | INFO | FULL | Intervention sur le terrain | score=0.6
+2026-05-01 22:09:06,283 | INFO | FULL | Cérémonie de condoléances | score=0.0245
+2026-05-01 22:09:06,345 | INFO | FULL | Camp d'hiver | score=0.0205
+2026-05-01 22:09:06,346 | INFO | FULL | Stage de formation | score=0.0245
+2026-05-01 22:09:06,380 | INFO | FULL | La troupe vous invite | score=0.6
+2026-05-01 22:09:06,504 | INFO | FULL | واعتزاز يشارك | score=0.6
+2026-05-01 22:09:06,506 | INFO | FULL | موعدنا المتعه | score=0.6
+2026-05-01 22:09:06,569 | INFO | FULL | احتفالا بعيد | score=0.6
+2026-05-01 22:09:06,639 | INFO | FULL | Stage de formation | score=0.0245
+2026-05-01 22:09:06,676 | INFO | FULL | Cadre d'octobre | score=0.6
+2026-05-01 22:09:06,769 | INFO | FULL | عاشت بالامس | score=0.6
+2026-05-01 22:09:06,779 | INFO | FULL | Cadre d'octobre | score=0.6
+2026-05-01 22:09:06,805 | INFO | FULL | Cadre d'octobre | score=0.6
+2026-05-01 22:09:06,834 | INFO | FULL | زهره عمرها | score=0.6
+2026-05-01 22:09:06,946 | INFO | FULL | Routiers et guides | score=0.016
+2026-05-01 22:09:06,947 | INFO | FULL | Début de l'aventure | score=0.0284
+2026-05-01 22:09:06,969 | INFO | FULL | بيان اقدم | score=0.6
+2026-05-01 22:09:06,983 | INFO | FULL | الحلقه الاخيره | score=0.6
+2026-05-01 22:09:07,028 | INFO | FULL | انطلقت اليوم | score=0.6
+2026-05-01 22:09:07,058 | INFO | FULL | Célébration du jour commémoratif | score=0.0199
+2026-05-01 22:09:07,117 | INFO | FULL | Camp d'été | score=0.0205
+2026-05-01 22:09:39,090 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,093 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,094 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,096 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,111 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,109 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,127 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,128 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,144 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,149 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,211 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,215 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,213 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,214 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,212 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,332 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,338 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,342 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,370 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,387 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,373 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,373 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,380 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,383 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,371 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,381 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,405 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,434 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,438 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,445 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,446 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,469 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,471 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,475 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,478 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,488 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,491 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,494 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,505 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,508 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,518 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,523 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,535 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,538 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,541 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,543 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,574 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,548 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,551 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,558 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,564 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,545 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,578 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,580 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,593 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,664 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-01 22:09:39,666 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.

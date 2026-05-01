@@ -137,10 +137,16 @@ def monitoring(data: MonitoringInput):
         std    = counts.std() + 1e-6
         z      = (counts - mean) / std
 
-        diff   = np.diff(counts, prepend=counts[0])
-        roll   = np.convolve(counts, np.ones(3)/3, mode='same')
-        X_if   = np.column_stack([counts, diff, roll])
-        n_anom = int((iforest.predict(X_if) == -1).sum())
+        # ✅ IsolationForest entraîné localement sur cette série
+        from sklearn.ensemble import IsolationForest as IF
+        diff  = np.diff(counts, prepend=counts[0])
+        roll  = np.convolve(counts, np.ones(3)/3, mode='same')
+        X_if  = np.column_stack([counts, diff, roll])
+
+        # Entraîner sur la série elle-même (unsupervised)
+        local_if = IF(contamination=0.15, random_state=42)
+        local_if.fit(X_if)
+        n_anom = int((local_if.predict(X_if) == -1).sum())
 
         last3  = float(counts[-3:].mean())
         risk   = int((z < -1.5).sum())*3 + int((z > 2.0).sum()) + n_anom*1.5
@@ -148,7 +154,8 @@ def monitoring(data: MonitoringInput):
         if counts[-1] == 0: risk += 3
         risk = round(risk, 1)
 
-        result = {
+        log.info(f"MONITOR | {data.unit_name} | risk={risk}")
+        return {
             "unit"              : data.unit_name,
             "risk_score"        : risk,
             "risk_level"        : "🔴 CRITIQUE"  if risk >= 8
@@ -161,23 +168,9 @@ def monitoring(data: MonitoringInput):
             "last_3m_average"   : round(last3, 2),
             "z_scores"          : z.tolist()
         }
-
-        log_mlflow(
-            run_name = f"monitor_{data.unit_name}_{datetime.now().strftime('%H%M%S')}",
-            params   = {"unit_name": data.unit_name,
-                        "n_months": len(data.monthly_counts)},
-            metrics  = {"risk_score": risk,
-                        "n_anomalies": float(n_anom),
-                        "last_3m_avg": last3}
-        )
-
-        log.info(f"MONITOR | {data.unit_name} | risk={risk}")
-        return result
-
     except Exception as e:
         log.error(f"ERREUR /predict/monitoring | {str(e)}")
         raise HTTPException(status_code=500, detail=str(e))
-
 # ════════════════════════════════════════════
 # ENDPOINT /predict/inspiration
 # ════════════════════════════════════════════
