@@ -1,5 +1,5 @@
 {
-  "trained_at": "2026-05-01T14:39:31.656236",
+  "trained_at": "2026-05-03T18:06:38.565907",
   "dataset": "zones_enrichies.csv",
   "best_model": "RandomForest",
   "models": {

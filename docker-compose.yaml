@@ -217,6 +217,8 @@ services:
       - PROJECT_NAME=emergency
       - MODELS_DIR=/app/models
     restart: always
+    extra_hosts:
+      - "host.docker.internal:host-gateway"  
     depends_on:
       - mlflow
     networks:
@@ -232,8 +234,16 @@ services:
       - ./Emergency/models:/app/models
       - ./logs/emergency:/app/logs
     environment:
+      - DB_SERVER=host.docker.internal
+      - DB_NAME=DWH_SCOUT          # ← nom de ta base
+      - DB_USER=sa2               # ← ton username SQL
+      - DB_PASSWORD=asmaasma # ← ton mot de passe
       - MLFLOW_TRACKING_URI=http://mlflow:5000
       - MODELS_DIR=/app/models
+    extra_hosts:
+      - "host.docker.internal:host-gateway"  
+      
+      
     depends_on:
       - mlflow
     networks:

@@ -1046,3 +1046,21 @@
 2026-05-01 22:09:39,593 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
 2026-05-01 22:09:39,664 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
 2026-05-01 22:09:39,666 | ERROR | ERREUR /predict/monitoring | X has 3 features, but IsolationForest is expecting 25 features as input.
+2026-05-02 14:23:38,522 | WARNING | Retrying (Retry(total=6, connect=6, read=7, redirect=7, status=7)) after connection broken by 'NewConnectionError("HTTPConnection(host='mlflow', port=5000): Failed to establish a new connection: [Errno 111] Connection refused")': /api/2.0/mlflow/experiments/get-by-name?experiment_name=scout-predictions
+2026-05-02 14:23:42,164 | WARNING | Retrying (Retry(total=5, connect=5, read=7, redirect=7, status=7)) after connection broken by 'NewConnectionError("HTTPConnection(host='mlflow', port=5000): Failed to establish a new connection: [Errno 111] Connection refused")': /api/2.0/mlflow/experiments/get-by-name?experiment_name=scout-predictions
+2026-05-02 14:23:42,191 | WARNING | ⚠️ MLflow non disponible : Cannot set a deleted experiment 'scout-predictions' as the active experiment. You can restore the experiment, or permanently delete the experiment to create a new one.
+2026-05-02 14:23:42,701 | INFO | ✅ Tous les modèles chargés
+2026-05-02 23:43:28,496 | WARNING | Retrying (Retry(total=6, connect=6, read=7, redirect=7, status=7)) after connection broken by 'NewConnectionError("HTTPConnection(host='mlflow', port=5000): Failed to establish a new connection: [Errno 111] Connection refused")': /api/2.0/mlflow/experiments/get-by-name?experiment_name=scout-predictions
+2026-05-02 23:43:32,808 | WARNING | Retrying (Retry(total=5, connect=5, read=7, redirect=7, status=7)) after connection broken by 'NewConnectionError("HTTPConnection(host='mlflow', port=5000): Failed to establish a new connection: [Errno 111] Connection refused")': /api/2.0/mlflow/experiments/get-by-name?experiment_name=scout-predictions
+2026-05-02 23:43:36,063 | WARNING | ⚠️ MLflow non disponible : Cannot set a deleted experiment 'scout-predictions' as the active experiment. You can restore the experiment, or permanently delete the experiment to create a new one.
+2026-05-02 23:43:37,284 | INFO | ✅ Tous les modèles chargés
+2026-05-03 14:49:28,985 | WARNING | ⚠️ MLflow non disponible : Cannot set a deleted experiment 'scout-predictions' as the active experiment. You can restore the experiment, or permanently delete the experiment to create a new one.
+2026-05-03 14:49:30,239 | INFO | ✅ Tous les modèles chargés
+2026-05-03 17:13:44,550 | WARNING | ⚠️ MLflow non disponible : Cannot set a deleted experiment 'scout-predictions' as the active experiment. You can restore the experiment, or permanently delete the experiment to create a new one.
+2026-05-03 17:13:46,059 | INFO | ✅ Tous les modèles chargés
+2026-05-03 17:31:45,648 | WARNING | âš ï¸ MLflow non disponible : Cannot set a deleted experiment 'scout-predictions' as the active experiment. You can restore the experiment, or permanently delete the experiment to create a new one.
+2026-05-03 17:31:46,700 | INFO | âœ… Tous les modÃ¨les chargÃ©s
+2026-05-03 17:44:55,337 | WARNING | âš ï¸ MLflow non disponible : Cannot set a deleted experiment 'scout-predictions' as the active experiment. You can restore the experiment, or permanently delete the experiment to create a new one.
+2026-05-03 17:44:57,092 | INFO | âœ… Tous les modÃ¨les chargÃ©s
+2026-05-03 17:54:44,609 | WARNING | âš ï¸ MLflow non disponible : Cannot set a deleted experiment 'scout-predictions' as the active experiment. You can restore the experiment, or permanently delete the experiment to create a new one.
+2026-05-03 17:54:45,602 | INFO | âœ… Tous les modÃ¨les chargÃ©s

@@ -9,19 +9,20 @@ from datetime import datetime
 
 # ─── CONNECTION STRING ─────────────────────────────────────
 DB_CONFIG = {
-    "server":   "localhost",
+    "server":   "host.docker.internal",
     "database": "DWH_SCOUT",
-    "username": "sa",
-    "password": "NewStrongPassword123!",
+    "username": "sa2",
+    "password": "asmaasma",
+   
 }
 
 CONN_STR = (
-    "DRIVER={ODBC Driver 17 for SQL Server};"
-    f"SERVER={DB_CONFIG['server']};"
-    f"DATABASE={DB_CONFIG['database']};"
+    "DRIVER={ODBC Driver 17 for SQL Server};"  # ← 18 au lieu de 17
+    f"SERVER={DB_CONFIG['server']},1433;"
     f"UID={DB_CONFIG['username']};"
     f"PWD={DB_CONFIG['password']};"
     "TrustServerCertificate=yes;"
+    "Encrypt=no;"
 )
 
 

@@ -56,7 +56,7 @@ def make_synthetic_data(n=200):
     alert_types   = ['fire','drowning','collapsed','isolated','crowd_danger','smoke','battery_low']
     urgency_map   = {'fire':'CRITICAL','drowning':'CRITICAL','collapsed':'CRITICAL',
                      'crowd_danger':'HIGH','isolated':'HIGH',
-                     'smoke':'MEDIUM','battery_low':'MEDIUM'}
+                     'smoke':'MEDIUM','battery_low':'MEDIUM','battery_low':'LOW'}
     action_map    = {'fire':'evacuate','drowning':'water_rescue','collapsed':'first_aid',
                      'crowd_danger':'crowd_control','isolated':'search_rescue',
                      'smoke':'notify_leader','battery_low':'notify_leader'}
@@ -71,6 +71,7 @@ def make_synthetic_data(n=200):
             'urgency_numeric':        {'CRITICAL':3,'HIGH':2,'MEDIUM':1,'LOW':0}[urgency_map[at]],
             'detection_confidence':   round(np.random.uniform(0.5, 1.0), 2),
             'battery_avg_pct':        round(np.random.uniform(10, 100), 1),
+            'dist_from_group_m':      round(np.random.uniform(0, 500), 1),  # ← ajouter
             'sos_active':             int(at in ['collapsed','drowning']),
             'fall_detected_dossard':  int(at == 'collapsed'),
             'action_code':            action_map[at],
@@ -101,9 +102,11 @@ def retrain():
         'detection_confidence', 'battery_avg_pct',
         'dist_from_group_m', 'sos_active', 'fall_detected_dossard'
     ]
-
     X = df[features].fillna(0)
     y = df['urgency_numeric'].clip(0, 3).astype(int)
+    y = y - y.min()
+
+  
 
     # Need at least 2 classes to train
     if len(y.unique()) < 2:
